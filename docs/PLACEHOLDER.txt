@@ -1,0 +1,1 @@
+Po zbudowaniu raportu w Power BI zapisz tutaj zrzut ekranu jako dashboard.png i podlinkuj go w README.md.

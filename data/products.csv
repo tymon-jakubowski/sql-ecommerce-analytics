@@ -1,0 +1,301 @@
+product_id,product_name,category_id,unit_price,unit_cost,is_active
+1,Mini Keyboard,1,494.9,344.15,True
+2,Smart Lotion,5,449.56,305.65,True
+3,Premium Paper Ream,9,526.26,371.07,True
+4,Smart Tent,4,131.26,94.76,False
+5,Mini Stapler,9,399.17,304.44,True
+6,Premium Crayons,7,391.21,312.46,True
+7,Pro Toothbrush,5,399.99,274.8,True
+8,Eco Pan Set,2,204.86,151.33,True
+9,Max Serum,5,135.12,94.63,True
+10,Max Serum,5,364.83,281.6,True
+11,Mini Lotion,5,170.31,118.89,True
+12,Mini Dumbbell,4,11.64,7.91,True
+13,Ultra Cream,5,259.0,186.27,True
+14,Lite Car Charger,8,364.34,269.02,True
+15,Mini Keyboard,1,310.2,223.66,True
+16,Classic Building Blocks,7,223.54,177.5,True
+17,Compact Plant Pot,10,35.99,28.03,True
+18,Premium Cap,3,330.8,225.03,True
+19,Eco Vitamin Pack,5,84.32,70.95,True
+20,Mini Organizer,9,232.36,187.44,True
+21,Max Shovel,10,239.4,181.23,True
+22,Ultra Stroller,7,179.34,147.92,True
+23,Deluxe Bottle,4,359.71,281.38,True
+24,Plus Watering Can,10,387.95,288.17,True
+25,Max Monitor,1,232.19,185.03,True
+26,Mini Seeds Pack,10,112.02,74.83,True
+27,Ultra Toothbrush,5,352.92,252.79,True
+28,Classic Shampoo,5,202.31,169.24,True
+29,Plus Mug,2,64.06,45.84,True
+30,Plus Cookware,2,306.83,234.52,True
+31,Pro Jacket,3,287.32,195.51,True
+32,Plus Shovel,10,303.61,198.83,True
+33,Premium Planner,6,186.64,135.97,True
+34,Plus T-Shirt,3,500.92,331.39,True
+35,Smart Bottle,4,347.38,270.53,True
+36,Ultra Toaster,2,376.47,308.62,True
+37,Lite Hose,10,295.29,224.17,True
+38,Premium Webcam,1,199.65,130.27,True
+39,Smart Crayons,7,465.02,374.74,False
+40,Plus Backpack,3,599.42,396.99,True
+41,Compact Stapler,9,272.28,209.95,True
+42,Eco Organizer,9,185.39,152.59,True
+43,Plus Yoga Mat,4,122.76,100.18,True
+44,Compact Plant Pot,10,106.27,75.81,True
+45,Lite Charger,1,480.46,312.07,True
+46,Premium Dumbbell,4,13.28,10.5,True
+47,Ultra Router,1,294.56,205.0,True
+48,Premium Kettle,2,466.1,322.63,True
+49,Max Paper Ream,9,492.87,371.39,True
+50,Max Knife,2,409.21,266.83,True
+51,Deluxe Shovel,10,317.29,224.3,True
+52,Ultra Headphones,1,262.22,170.55,True
+53,Deluxe Toaster,2,278.81,189.62,False
+54,Classic Desk Lamp,9,490.56,332.62,True
+55,Smart Gloves,4,487.96,347.76,True
+56,Max Plush Toy,7,246.18,173.22,True
+57,Premium Backpack,3,143.39,98.48,True
+58,Deluxe T-Shirt,3,43.8,31.29,True
+59,Mini Pan Set,2,94.03,61.83,True
+60,Max Dumbbell,4,80.31,65.68,False
+61,Pro Car Charger,8,36.49,26.09,True
+62,Mini Pan Set,2,178.5,130.61,True
+63,Compact Wiper Set,8,97.21,76.69,True
+64,Classic Monitor,1,203.0,169.42,True
+65,Smart Gloves,10,400.81,334.22,True
+66,Ultra Blender,2,512.04,338.21,True
+67,Mini Bike Light,4,379.95,258.78,True
+68,Mini Wiper Set,8,311.62,208.12,True
+69,Eco Floor Mat,8,135.8,110.25,True
+70,Max Plush Toy,7,127.48,96.87,True
+71,Plus Wiper Set,8,355.83,275.87,True
+72,Ultra Rope,4,253.74,194.96,True
+73,Compact Shovel,10,444.43,322.73,True
+74,Pro Puzzle,7,370.54,295.28,True
+75,Compact Atlas,6,300.98,247.68,True
+76,Smart Blender,2,461.2,374.7,True
+77,Mini Pan Set,2,463.1,314.14,True
+78,Max Novel,6,289.31,238.08,True
+79,Lite Blender,2,312.56,231.11,True
+80,Ultra Planner,6,436.82,320.7,True
+81,Deluxe Toaster,2,62.15,51.26,True
+82,Ultra Pan Set,2,444.02,310.86,True
+83,Compact Air Freshener,8,147.07,111.86,True
+84,Plus Car Charger,8,96.73,63.37,True
+85,Eco Car Charger,8,341.04,223.43,True
+86,Classic Wiper Set,8,237.41,153.66,True
+87,Deluxe Paper Ream,9,482.7,340.96,True
+88,Premium Mug,2,326.95,276.01,True
+89,Mini Wiper Set,8,250.09,186.13,True
+90,Smart Belt,3,382.89,313.61,True
+91,Compact Keyboard,1,409.19,335.57,True
+92,Pro Cap,3,317.68,261.8,True
+93,Pro Stapler,9,90.23,61.49,True
+94,Pro Belt,3,315.33,264.23,False
+95,Pro Toaster,2,407.86,321.59,True
+96,Lite Building Blocks,7,489.55,321.38,True
+97,Ultra Whiteboard,9,26.17,20.86,True
+98,Ultra Paper Ream,9,423.01,299.35,True
+99,Max Serum,5,104.01,81.25,True
+100,Smart Air Freshener,8,295.91,246.56,True
+101,Pro Charger,1,354.9,285.28,True
+102,Mini Desk Lamp,9,529.22,392.11,True
+103,Classic Belt,3,95.37,62.33,True
+104,Premium Cookbook,6,399.66,281.41,True
+105,Max Knife,2,223.09,164.59,True
+106,Deluxe Notebook,6,148.46,114.84,True
+107,Classic Wiper Set,8,223.21,167.67,True
+108,Deluxe Stroller,7,155.41,130.23,True
+109,Premium Shampoo,5,321.1,231.12,True
+110,Smart Cap,3,340.73,262.71,True
+111,Smart Dumbbell,4,331.34,252.27,True
+112,Mini Serum,5,540.08,355.13,True
+113,Smart Phone Mount,8,192.5,129.21,True
+114,Pro Car Charger,8,49.91,33.46,False
+115,Plus Monitor,1,95.05,73.33,True
+116,Compact Yoga Mat,4,496.57,331.73,True
+117,Max Phone Mount,8,68.74,52.27,True
+118,Pro Crayons,7,401.44,309.98,True
+119,Ultra Toaster,2,305.64,258.15,True
+120,Mini Tent,4,86.5,69.68,True
+121,Deluxe Gloves,10,520.26,336.43,True
+122,Smart Headset,6,193.62,160.07,True
+123,Premium Monitor,1,80.45,64.52,True
+124,Deluxe Shampoo,5,124.92,96.98,True
+125,Classic Watering Can,10,48.56,38.23,True
+126,Compact Toothbrush,5,373.29,261.41,True
+127,Pro Rattle,7,284.68,218.11,True
+128,Plus Tent,4,461.45,308.61,True
+129,Compact Cream,5,445.17,340.86,True
+130,Compact Cookbook,6,61.69,46.47,True
+131,Classic Plush Toy,7,173.69,138.85,False
+132,Classic Cookware,2,235.52,182.04,True
+133,Pro Headset,6,399.88,282.7,True
+134,Mini Cap,3,283.01,193.61,True
+135,Ultra Novel,6,471.06,313.89,True
+136,Smart Watering Can,10,247.63,178.84,True
+137,Deluxe Shampoo,5,172.51,118.85,True
+138,Classic Shovel,10,64.45,53.93,True
+139,Premium Gloves,10,290.88,188.66,True
+140,Pro Watering Can,10,53.34,38.5,True
+141,Deluxe Backpack,3,25.83,19.6,False
+142,Eco Desk Lamp,9,392.38,271.75,True
+143,Compact Webcam,1,385.0,321.34,True
+144,Max Floor Mat,8,406.45,343.96,True
+145,Ultra Backpack,3,247.17,163.54,True
+146,Plus Charger,1,447.4,341.85,True
+147,Plus Watering Can,10,207.36,161.79,True
+148,Compact Novel,6,50.3,38.5,True
+149,Mini Toothbrush,5,162.45,122.06,True
+150,Max Seeds Pack,10,574.35,399.04,True
+151,Eco Monitor,1,247.52,201.28,True
+152,Pro Plant Pot,10,100.59,84.78,True
+153,Classic Gloves,10,262.55,171.05,True
+154,Smart Tent,4,177.48,117.39,True
+155,Plus Atlas,6,311.54,214.17,True
+156,Classic Seeds Pack,10,156.45,123.26,True
+157,Max Pan Set,2,162.2,116.88,True
+158,Classic Organizer,9,241.62,178.16,True
+159,Ultra Novel,6,531.93,361.51,True
+160,Lite Paper Ream,9,64.33,45.25,True
+161,Smart Air Freshener,8,29.41,19.16,True
+162,Plus Shampoo,5,123.07,102.2,True
+163,Smart Hoodie,3,30.69,25.13,True
+164,Mini Yoga Mat,4,352.83,280.78,True
+165,Eco Cream,5,6.91,5.66,True
+166,Max Shampoo,5,280.02,205.73,True
+167,Premium Toothbrush,5,430.48,337.28,True
+168,Classic Phone Mount,8,278.75,194.55,True
+169,Plus Phone Mount,8,32.65,24.18,True
+170,Lite Plant Pot,10,29.19,23.71,True
+171,Pro Router,1,21.2,17.36,True
+172,Premium Kettle,2,321.4,229.84,True
+173,Pro Cream,5,309.5,249.55,True
+174,Deluxe Whiteboard,9,160.25,105.43,True
+175,Classic Gloves,10,218.89,147.81,True
+176,Smart Watering Can,10,305.3,242.29,True
+177,Plus Rattle,7,21.95,16.78,False
+178,Ultra Charger,1,420.27,291.45,True
+179,Plus Desk Lamp,9,293.85,239.56,True
+180,Ultra Organizer,9,100.27,73.31,True
+181,Pro Belt,3,554.71,397.27,True
+182,Smart Router,1,486.23,352.75,True
+183,Plus Toaster,2,309.18,239.85,True
+184,Deluxe Webcam,1,17.04,12.17,True
+185,Compact Whiteboard,9,341.01,246.25,True
+186,Mini Cap,3,405.37,291.68,True
+187,Deluxe Car Charger,8,246.71,208.26,True
+188,Eco Toothbrush,5,201.83,166.14,True
+189,Eco Building Blocks,7,98.29,64.0,True
+190,Ultra Puzzle,7,522.53,344.3,True
+191,Premium Rope,4,464.66,351.95,True
+192,Max Floor Mat,8,431.8,293.8,True
+193,Max Serum,5,511.78,346.9,True
+194,Pro Hose,10,355.05,298.72,True
+195,Eco Watering Can,10,471.52,355.59,True
+196,Eco Floor Mat,8,312.2,234.49,True
+197,Deluxe Cookbook,6,109.14,82.71,True
+198,Mini Shampoo,5,99.37,69.33,True
+199,Deluxe Webcam,1,64.3,44.08,True
+200,Eco Jacket,3,105.92,84.82,True
+201,Premium Monitor,1,31.02,22.84,True
+202,Lite Cap,3,245.08,200.73,True
+203,Plus Pan Set,2,531.73,351.3,True
+204,Classic Air Freshener,8,460.22,381.43,True
+205,Plus Hose,10,64.66,43.31,True
+206,Eco Cookbook,6,89.54,70.3,True
+207,Compact Pan Set,2,380.9,295.38,True
+208,Compact Headset,6,447.37,305.21,True
+209,Deluxe Plush Toy,7,436.92,358.97,True
+210,Lite Toaster,2,101.18,75.9,True
+211,Lite Cookware,2,513.15,341.28,True
+212,Smart Wiper Set,8,131.02,103.12,True
+213,Deluxe Headphones,1,428.0,312.06,True
+214,Premium Paper Ream,9,290.87,216.94,True
+215,Max Dumbbell,4,299.49,195.4,True
+216,Eco Seeds Pack,10,110.87,87.05,False
+217,Max Dumbbell,4,185.48,132.01,True
+218,Deluxe Shovel,10,268.72,215.1,True
+219,Mini Toaster,2,235.15,190.16,True
+220,Ultra Phone Mount,8,32.39,24.79,True
+221,Classic Building Blocks,7,400.8,318.49,True
+222,Smart Wiper Set,8,303.96,257.41,True
+223,Plus Belt,3,228.37,186.01,True
+224,Mini Keyboard,1,243.69,160.21,True
+225,Ultra Serum,5,372.45,265.68,True
+226,Classic Lotion,5,174.84,140.37,True
+227,Compact Seeds Pack,10,275.77,182.6,True
+228,Plus Router,1,306.07,214.91,True
+229,Deluxe Gloves,4,394.38,296.71,True
+230,Max Gloves,4,312.26,206.03,True
+231,Classic Pan Set,2,223.2,166.22,True
+232,Mini Yoga Mat,4,382.18,268.66,True
+233,Pro Rope,4,122.03,83.13,True
+234,Mini Dumbbell,4,330.05,268.8,True
+235,Max Phone Mount,8,411.85,271.52,True
+236,Deluxe Backpack,3,432.26,282.05,True
+237,Plus Phone Mount,8,202.8,131.59,True
+238,Premium Rattle,7,18.82,14.17,True
+239,Classic Shovel,10,560.54,374.7,True
+240,Compact Toothbrush,5,280.63,198.48,True
+241,Lite Paper Ream,9,551.95,369.93,True
+242,Pro Watering Can,10,448.94,307.04,True
+243,Premium Rattle,7,334.25,259.7,True
+244,Premium Cap,3,210.51,166.94,True
+245,Compact Backpack,3,10.4,7.97,True
+246,Max Toaster,2,87.46,59.64,True
+247,Eco Knife,2,100.28,81.07,True
+248,Eco Seeds Pack,10,576.27,373.5,False
+249,Max Seeds Pack,10,168.68,111.9,True
+250,Premium Car Charger,8,415.73,333.85,True
+251,Smart Novel,6,392.38,276.03,True
+252,Pro Atlas,6,253.98,209.0,True
+253,Deluxe Pan Set,2,250.29,187.18,False
+254,Eco Bike Light,4,212.71,144.57,True
+255,Mini Gloves,10,192.35,132.01,True
+256,Lite Vitamin Pack,5,441.19,357.75,True
+257,Max Hose,10,260.12,215.87,False
+258,Lite Blender,2,260.1,177.35,False
+259,Classic Gloves,4,88.08,71.36,True
+260,Plus Whiteboard,9,323.14,217.88,True
+261,Eco Toothbrush,5,155.59,106.69,True
+262,Smart Floor Mat,8,248.16,188.55,True
+263,Lite Stroller,7,62.98,51.97,True
+264,Max Car Charger,8,438.23,330.13,True
+265,Max Whiteboard,9,241.55,182.25,True
+266,Deluxe Crayons,7,437.63,349.78,True
+267,Classic Lotion,5,410.23,295.22,True
+268,Eco Hoodie,3,339.89,285.66,False
+269,Classic Shovel,10,143.86,107.77,True
+270,Max Serum,5,299.8,226.68,True
+271,Smart Kettle,2,325.86,227.82,False
+272,Eco Yoga Mat,4,134.25,88.85,True
+273,Lite Air Freshener,8,258.52,190.63,True
+274,Premium Desk Lamp,9,125.71,90.0,True
+275,Ultra Yoga Mat,4,55.5,44.17,True
+276,Smart Jacket,3,87.2,58.2,True
+277,Eco Dumbbell,4,186.79,146.16,True
+278,Premium Charger,1,542.38,355.9,True
+279,Max Car Charger,8,305.95,249.73,True
+280,Deluxe Toaster,2,452.01,328.82,True
+281,Pro Cream,5,203.55,132.95,True
+282,Compact Serum,5,111.46,72.28,True
+283,Premium Novel,6,206.22,155.39,True
+284,Premium Plant Pot,10,164.98,131.83,True
+285,Compact Car Charger,8,195.26,146.68,True
+286,Mini Cookbook,6,565.93,371.07,True
+287,Plus Phone Mount,8,309.8,229.33,True
+288,Eco Toothbrush,5,172.23,131.68,True
+289,Max Novel,6,384.78,290.63,True
+290,Mini Knife,2,386.96,303.44,True
+291,Deluxe Hose,10,322.93,269.23,True
+292,Compact Headset,6,515.78,369.94,False
+293,Pro Crayons,7,270.39,227.25,True
+294,Max Crayons,7,271.93,201.08,False
+295,Mini Atlas,6,464.09,352.11,True
+296,Pro Dumbbell,4,100.37,68.43,True
+297,Smart Jacket,3,577.1,385.61,True
+298,Deluxe Seeds Pack,10,463.96,351.87,True
+299,Mini Tent,4,351.8,227.94,True
+300,Compact Vitamin Pack,5,201.7,151.14,True
